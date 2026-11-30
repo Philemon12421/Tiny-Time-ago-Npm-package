@@ -8,6 +8,7 @@ Turn a date into friendly text like **"5 minutes ago"** or **"in 3 days"**.
 
 Tiny, typed, zero dependencies, and multilingual out of the box.
 
+
 ---
 
 ## Table of contents
