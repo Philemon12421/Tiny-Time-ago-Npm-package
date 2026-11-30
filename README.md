@@ -1,8 +1,8 @@
 # tiny-time-ago
 
-[![npm version](https://img.shields.io/npm/v/tiny-time-ago.svg)](https://www.npmjs.com/package/tiny-time-ago)
-[![license](https://img.shields.io/npm/l/tiny-time-ago.svg)](./LICENSE)
-[![types](https://img.shields.io/npm/types/tiny-time-ago.svg)](https://www.npmjs.com/package/tiny-time-ago)
+[![npm version](https://img.shields.io/npm/v/@philemon4u/tiny-time-ago.svg)](https://www.npmjs.com/package/@philemon4u/tiny-time-ago)
+[![license](https://img.shields.io/npm/l/@philemon4u/tiny-time-ago.svg)](./LICENSE)
+[![types](https://img.shields.io/npm/types/@philemon4u/tiny-time-ago.svg)](https://www.npmjs.com/package/@philemon4u/tiny-time-ago)
 
 Turn a date into friendly text like **"5 minutes ago"** or **"in 3 days"**.
 
@@ -33,7 +33,7 @@ Tiny, typed, zero dependencies, and multilingual out of the box.
 
 Websites and apps often show *when* something happened: a comment posted, a message sent, a file edited. A raw timestamp like `2026-11-30T09:15:00Z` is hard for people to read, while **"13 minutes ago"** is instantly clear.
 
-`tiny-time-ago` does that conversion for you with a single function, `timeAgo()`. It works for the past ("2 hours ago") and the future ("in 3 days").
+`@philemon4u/tiny-time-ago` does that conversion for you with a single function, `timeAgo()`. It works for the past ("2 hours ago") and the future ("in 3 days").
 
 ## Why use it?
 
@@ -49,21 +49,21 @@ Websites and apps often show *when* something happened: a comment posted, a mess
 ## Installation
 
 ```bash
-npm install tiny-time-ago
+npm install @philemon4u/tiny-time-ago
 ```
 
 Or with another package manager:
 
 ```bash
-yarn add tiny-time-ago
-pnpm add tiny-time-ago
-bun add tiny-time-ago
+yarn add @philemon4u/tiny-time-ago
+pnpm add @philemon4u/tiny-time-ago
+bun add @philemon4u/tiny-time-ago
 ```
 
 ## Quick start
 
 ```js
-import { timeAgo } from "tiny-time-ago";
+import { timeAgo } from "@philemon4u/tiny-time-ago";
 
 timeAgo(Date.now() - 5 * 60 * 1000);          // "5 minutes ago"
 timeAgo(Date.now() + 3 * 24 * 60 * 60 * 1000); // "in 3 days"
@@ -74,7 +74,7 @@ timeAgo(new Date());                          // "now"
 Using CommonJS (`require`)? That works too:
 
 ```js
-const { timeAgo } = require("tiny-time-ago");
+const { timeAgo } = require("@philemon4u/tiny-time-ago");
 ```
 
 ## How it works
@@ -127,7 +127,7 @@ Returns a `string` describing how far `date` is from now.
 The package exports these types:
 
 ```ts
-import { timeAgo, type TimeAgoOptions, type DateInput } from "tiny-time-ago";
+import { timeAgo, type TimeAgoOptions, type DateInput } from "@philemon4u/tiny-time-ago";
 ```
 
 ## Examples
@@ -172,7 +172,7 @@ timeAgo(target, { now }); // "2 hours ago", always the same result
 ### In a React component
 
 ```jsx
-import { timeAgo } from "tiny-time-ago";
+import { timeAgo } from "@philemon4u/tiny-time-ago";
 
 function Comment({ text, createdAt }) {
   return (
@@ -187,7 +187,7 @@ function Comment({ text, createdAt }) {
 
 ```html
 <script type="module">
-  import { timeAgo } from "https://cdn.jsdelivr.net/npm/tiny-time-ago/dist/index.js";
+  import { timeAgo } from "https://cdn.jsdelivr.net/npm/@philemon4u/tiny-time-ago/dist/index.js";
   document.querySelector("#posted").textContent = timeAgo("2026-11-30T08:00:00Z");
 </script>
 ```

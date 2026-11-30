@@ -1,6 +1,6 @@
 {
-  "name": "tiny-time-ago",
-  "version": "0.1.0",
+  "name": "@philemon4u/tiny-time-ago",
+  "version": "0.1.1",
   "description": "Tiny, zero-dependency \"5 minutes ago\" / \"in 3 days\" formatter built on Intl.RelativeTimeFormat. Multilingual, typed, tree-shakeable.",
   "keywords": [
     "time-ago",
